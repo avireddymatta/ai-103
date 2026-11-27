@@ -1,0 +1,28 @@
+# ── Build output ───────────────────────────────────────────────
+bin/
+obj/
+*.user
+.vs/
+.vscode/*
+!.vscode/extensions.json
+*.log
+TestResults/
+
+# ── Anything that could hold real values. This repo is PUBLIC. ──
+# Local config goes in `dotnet user-secrets` (stored outside the repo, in %APPDATA%),
+# never in a committed file.
+appsettings.*.local.json
+appsettings.Local.json
+*.env
+.env*
+!.env.example
+*.pfx
+*.pem
+*.key
+*.publishsettings
+local.settings.json
+
+# Azure CLI / Bicep outputs that can contain resource IDs, principal IDs or connection strings
+*.parameters.local.json
+deployment-outputs*.json
+.azure/
